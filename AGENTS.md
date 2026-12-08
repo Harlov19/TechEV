@@ -16,7 +16,7 @@ All mobile code under `mobile/lib/` must follow `docs/architecture.md`:
 5. **Composition root in `mobile/lib/app/di.dart`:** Wire data sources, repositories, use cases, and controllers in `AppDependencies`.
 
 ## 3. Flutter Design System Enforcement (Strict)
-All UI work under `mobile/` must follow the Luma-inspired design system documented in `docs/design-system.md`.
+All UI work under `mobile/` must follow the Modern WhatsApp-inspired design system documented in `docs/design-system.md`.
 
 ### Mandatory Rules for `mobile/lib/features/**`
 1. **No hardcoded colors:** Never write `Color(0x...)` or `Colors.*` inside feature screens or feature widgets. Always use `context.colors.*` (`AppSemanticColors`) or `Theme.of(context).colorScheme.*`.

@@ -1,7 +1,7 @@
-# TechEv Design System (Luma-Inspired)
+# TechEv Design System (Modern WhatsApp-Inspired)
 
 **Product:** TechEv — Ethiopian Tech Events Discovery App  
-**Aesthetic Direction:** Minimalist, editorial, high-contrast Luma-inspired UI (`lu.ma`). Surfaces rely on `1px` hairline borders and crisp typography rather than heavy drop shadows or gradients.
+**Aesthetic Direction:** Modern WhatsApp mobile design system — clean white/charcoal surfaces, signature WhatsApp green accents (`#1DAA61` / `#21C063`), soft-green active pill indicators (`#D8FDD2` / `#103629`), pill-shaped search & filter controls, `1px` hairline borders, and `0dp` elevation.
 
 ---
 
@@ -11,37 +11,39 @@
 
 | Token | Light | Dark | Usage |
 | :--- | :--- | :--- | :--- |
-| `bgCanvas` | `#F7F7F8` | `#111214` | Main scaffold / scroll background |
-| `bgSurface` | `#FFFFFF` | `#1A1B1E` | Cards, search input, bottom bars, sheets |
-| `bgSurfaceSubtle` | `#F0F1F4` | `#23252A` | Icon boxes, unselected chips, secondary fills |
-| `borderSubtle` | `#E4E6EB` | `#2A2D34` | `1px` card outlines and dividers |
-| `borderStrong` | `#D0D5DD` | `#3B3F49` | Focused inputs, active chip outlines |
-| `textPrimary` | `#111318` | `#F4F5F7` | Titles, headings, primary labels |
-| `textSecondary` | `#525866` | `#A1A7B3` | Descriptions, venues, host names |
-| `textMuted` | `#868C98` | `#6E7482` | Captions, placeholders, timestamps |
-| `brandPrimary` | `#2563EB` | `#3B82F6` | Date accents, links, active nav/indicators |
-| `ctaPrimaryBg` | `#111318` | `#F4F5F7` | Primary CTA buttons (`Register`, `Submit Event`) |
-| `ctaPrimaryFg` | `#FFFFFF` | `#111318` | Text/icons inside primary CTA buttons |
-| `badgeFreeBg` | `#ECFDF3` | `#0B2E1E` | `Free` badge background |
-| `badgeFreeFg` | `#067647` | `#4ADE80` | `Free` badge text |
-| `badgeOnlineBg` | `#EFF6FF` | `#13233D` | `Online` / `Hybrid` badge background |
-| `badgeOnlineFg` | `#1D4ED8` | `#60A5FA` | `Online` / `Hybrid` badge text |
-| `badgePhysicalBg` | `#F3F4F6` | `#23252A` | `In-Person` badge background |
-| `badgePhysicalFg` | `#374151` | `#D1D5DB` | `In-Person` badge text |
-| `badgeUrgentBg` | `#FFF7ED` | `#331B0E` | Deadline / urgent badge background |
-| `badgeUrgentFg` | `#C2410C` | `#FB923C` | Deadline / urgent badge text |
+| `bgCanvas` | `#F7F8FA` | `#0B141A` | Main scaffold / feed background |
+| `bgSurface` | `#FFFFFF` | `#182229` | Event cards, app bar, bottom bars, sheets |
+| `bgSurfaceSubtle` | `#F0F2F5` | `#202C33` | Pill search bar, unselected filter chips, icon boxes |
+| `borderSubtle` | `#E9EDEF` | `#222E35` | `1px` card outlines and hairline dividers |
+| `borderStrong` | `#D1D7DB` | `#313D45` | Focused inputs, active outlines |
+| `textPrimary` | `#111B21` | `#E9EDEF` | Titles, headings, primary labels |
+| `textSecondary` | `#54656F` | `#8696A0` | Descriptions, venues, host names |
+| `textMuted` | `#667781` | `#667781` | Captions, placeholders, timestamps |
+| `brandPrimary` | `#1DAA61` | `#21C063` | Brand title, date accents, links, verified check |
+| `ctaPrimaryBg` | `#1DAA61` | `#21C063` | Primary pill CTA buttons (`Register`, `Submit Event`) |
+| `ctaPrimaryFg` | `#FFFFFF` | `#0B141A` | Text/icons inside primary CTA buttons |
+| `navIndicatorBg` | `#D8FDD2` | `#103629` | Active bottom nav pill & selected filter chip fill |
+| `navIndicatorFg` | `#105A34` | `#25D366` | Active bottom nav icon & selected filter chip text |
+| `badgeFreeBg` | `#D8FDD2` | `#103629` | `Free` badge background |
+| `badgeFreeFg` | `#105A34` | `#25D366` | `Free` badge text |
+| `badgeOnlineBg` | `#E7F3FF` | `#122B40` | `Online` / `Hybrid` badge background |
+| `badgeOnlineFg` | `#0B57D0` | `#66B2FF` | `Online` / `Hybrid` badge text |
+| `badgePhysicalBg` | `#F0F2F5` | `#202C33` | `In-Person` badge background |
+| `badgePhysicalFg` | `#3B4A54` | `#D1D7DB` | `In-Person` badge text |
+| `badgeUrgentBg` | `#FFF4E5` | `#332010` | Deadline / urgent badge background |
+| `badgeUrgentFg` | `#B54708` | `#FDBA74` | Deadline / urgent badge text |
 
 ---
 
 ## 2. Typography
 
-Primary font family: **`Plus Jakarta Sans`** (clean geometric sans; tabular numerals enabled for dates, times, and prices).
+Clean geometric sans-serif with tabular numerals (`tabular-nums`) for dates, times, and prices.
 
 | Style Name | Size | Weight | Line Height | Letter Spacing | Usage |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `displayTitle` | `24sp` | `w700` | `1.20` | `-0.4` | Event Detail hero title |
-| `screenTitle` | `20sp` | `w700` | `1.25` | `-0.3` | Top-level screen titles |
-| `sectionTitle` | `16sp` | `w600` | `1.30` | `-0.2` | Section headers (`This Week`, `About`) |
+| `screenTitle` | `22sp` | `w700` | `1.25` | `-0.3` | Top-level WhatsApp-style screen titles |
+| `sectionTitle` | `16sp` | `w600` | `1.30` | `-0.2` | Section headers (`Upcoming Tech Events`, `About`) |
 | `cardTitle` | `15sp` | `w600` | `1.30` | `-0.1` | Event list card titles |
 | `body` | `14sp` | `w400` | `1.50` | `0.0` | Descriptions, body copy |
 | `meta` | `13sp` | `w500` | `1.35` | `0.0` | Dates, venue labels, organizer names |
@@ -56,11 +58,11 @@ Primary font family: **`Plus Jakarta Sans`** (clean geometric sans; tabular nume
   * Horizontal page margin: `16px` (`AppSpacing.md`)
   * Card gap in vertical lists: `12px` (`AppSpacing.sm`)
 * **Border Radius (`AppRadii`):**
-  * `sm = 8` — small icon containers (`40x40` icon box uses `10`), compact thumbs
-  * `iconBox = 10` — Luma-style `40x40` detail metadata icon boxes
-  * `md = 12` — square event cover thumbnails, inputs, buttons
-  * `lg = 16` — cards, bottom sheets
-  * `pill = 999` — status badges, filter chips
+  * `sm = 8` — compact thumbs/badges
+  * `iconBox = 12` — `40x40` detail metadata icon boxes
+  * `md = 12` — square event cover thumbnails, inputs
+  * `lg = 16` — event cards, bottom sheets
+  * `pill = 999` — WhatsApp search bar, primary/secondary buttons, filter chips, status badges, nav indicator
 * **Elevation:**
   * `0dp` everywhere. Surfaces are separated by `bgCanvas` vs. `bgSurface` and `1px` `borderSubtle`.
 
@@ -71,10 +73,10 @@ Primary font family: **`Plus Jakarta Sans`** (clean geometric sans; tabular nume
 All feature screens must compose from these primitives:
 
 1. **`AppCard`** — Surface container (`bgSurface`, `1px borderSubtle`, `radius 16`, `elevation 0`).
-2. **`EventListCard`** — Compact scannable card: `76x76` rounded-square (`radius 12`) flyer thumbnail + date (`brandPrimary`), 2-line `cardTitle`, organizer/venue line, and `StatusPill` row (`In-Person`/`Online` + `Free`/`ETB`).
-3. **`IconInfoRow`** — `40x40` `bgSurfaceSubtle` box (`radius 10`, `1px borderSubtle`) + primary label + secondary muted detail (used for Date/Time, Venue/City, Registration Deadline).
-4. **`StatusPill`** — Compact capsule (`padding: 4x8`, `radius 999`) using semantic badge presets (`free`, `online`, `physical`, `urgent`, `neutral`).
-5. **`CategoryChip`** — `36px`-tall pill chip with optional icon for category/format filtering.
-6. **`AppPrimaryButton` / `AppSecondaryButton`** — `48px` height, `radius 12`, flat (`elevation 0`).
-7. **`OrganizerRow`** — `28x28` avatar/logo + organizer name + optional verified badge.
-8. **`AppSearchBar`** — `44px` height, `bgSurface`, `1px borderSubtle`, `radius 12`.
+2. **`EventListCard`** — Compact scannable card: `76x76` rounded-square (`radius 12`) flyer thumbnail + date (`brandPrimary`), 2-line `cardTitle`, organizer/venue line, and `StatusPill` row.
+3. **`IconInfoRow`** — `40x40` `bgSurfaceSubtle` box (`radius 12`, `1px borderSubtle`) + primary label + muted detail.
+4. **`StatusPill`** — Capsule (`padding: 4x8`, `radius 999`) using semantic badge presets (`free`, `online`, `physical`, `urgent`, `neutral`).
+5. **`CategoryChip`** — `36px`-tall WhatsApp filter pill (`navIndicatorBg`/`Fg` when selected, `bgSurfaceSubtle` when unselected).
+6. **`AppPrimaryButton` / `AppSecondaryButton`** — `48px` height, `radius 999` pill shape, flat (`elevation 0`), WhatsApp green primary fill.
+7. **`OrganizerRow`** — `28x28` circular/rounded logo + organizer name + green verified checkmark icon.
+8. **`AppSearchBar`** — `44px` height, `bgSurfaceSubtle` fill, `radius 999` pill shape (signature WhatsApp search bar).
