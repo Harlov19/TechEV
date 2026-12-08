@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:techev/core/theme/app_theme.dart';
 import 'package:techev/core/theme/tokens.dart';
 
-/// Displays an organizer avatar/initials badge, name, and optional verified badge.
+/// Displays an organizer circular avatar/initials badge, name, and verified check.
 class OrganizerRow extends StatelessWidget {
   const OrganizerRow({
     super.key,
@@ -29,17 +29,13 @@ class OrganizerRow extends StatelessWidget {
           height: AppSizes.avatarSm,
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: colors.bgSurfaceSubtle,
-            borderRadius: BorderRadius.circular(AppRadii.sm),
-            border: Border.all(
-              color: colors.borderSubtle,
-              width: AppSizes.borderWidth,
-            ),
+            color: colors.navIndicatorBg,
+            shape: BoxShape.circle,
           ),
           child: Text(
             initial,
             style: context.text.badge.copyWith(
-              color: colors.textPrimary,
+              color: colors.navIndicatorFg,
               fontWeight: FontWeight.w700,
             ),
           ),

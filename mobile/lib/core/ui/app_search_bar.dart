@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:techev/core/theme/app_theme.dart';
 import 'package:techev/core/theme/tokens.dart';
 
-/// Compact search input styled with surface fill and 1px hairline border.
+/// WhatsApp-style pill search input with subtle fill and no heavy outline.
 class AppSearchBar extends StatelessWidget {
   const AppSearchBar({
     super.key,
@@ -50,7 +50,7 @@ class AppSearchBar extends StatelessWidget {
                 )
               : null,
           contentPadding: const EdgeInsets.symmetric(
-            horizontal: AppSpacing.sm,
+            horizontal: AppSpacing.md,
             vertical: AppSpacing.xs,
           ),
         ),

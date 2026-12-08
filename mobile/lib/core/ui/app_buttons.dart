@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:techev/core/theme/app_theme.dart';
 import 'package:techev/core/theme/tokens.dart';
 
-/// High-contrast flat primary CTA button.
+/// WhatsApp-style flat pill primary CTA button.
 class AppPrimaryButton extends StatelessWidget {
   const AppPrimaryButton({
     super.key,
@@ -21,7 +21,7 @@ class AppPrimaryButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final colors = context.colors;
 
-    final button = FilledButton(
+    return FilledButton(
       onPressed: onPressed,
       style: FilledButton.styleFrom(
         backgroundColor: colors.ctaPrimaryBg,
@@ -31,9 +31,7 @@ class AppPrimaryButton extends StatelessWidget {
         elevation: 0,
         minimumSize: Size(isExpanded ? double.infinity : 0, AppSizes.buttonHeight),
         padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppRadii.md),
-        ),
+        shape: const StadiumBorder(),
         textStyle: context.text.cardTitle,
       ),
       child: Row(
@@ -48,12 +46,10 @@ class AppPrimaryButton extends StatelessWidget {
         ],
       ),
     );
-
-    return button;
   }
 }
 
-/// Outlined flat secondary button using 1px subtle border.
+/// Outlined pill secondary button using 1px subtle border.
 class AppSecondaryButton extends StatelessWidget {
   const AppSecondaryButton({
     super.key,
@@ -76,17 +72,15 @@ class AppSecondaryButton extends StatelessWidget {
       onPressed: onPressed,
       style: OutlinedButton.styleFrom(
         backgroundColor: colors.bgSurface,
-        foregroundColor: colors.textPrimary,
+        foregroundColor: colors.brandPrimary,
         elevation: 0,
         minimumSize: Size(isExpanded ? double.infinity : 0, AppSizes.buttonHeight),
         padding: const EdgeInsets.symmetric(horizontal: AppSpacing.md),
         side: BorderSide(
-          color: colors.borderSubtle,
+          color: colors.borderStrong,
           width: AppSizes.borderWidth,
         ),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppRadii.md),
-        ),
+        shape: const StadiumBorder(),
         textStyle: context.text.cardTitle,
       ),
       child: Row(

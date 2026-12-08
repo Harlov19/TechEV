@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:techev/core/theme/app_theme.dart';
 import 'package:techev/core/theme/tokens.dart';
 
-/// Luma-style metadata row pairing a 40x40 rounded icon box with two text lines.
+/// Metadata row pairing a 40x40 rounded icon box with two text lines.
 class IconInfoRow extends StatelessWidget {
   const IconInfoRow({
     super.key,
@@ -32,17 +32,13 @@ class IconInfoRow extends StatelessWidget {
           width: AppSizes.iconBox,
           height: AppSizes.iconBox,
           decoration: BoxDecoration(
-            color: colors.bgSurfaceSubtle,
+            color: highlightTitle ? colors.navIndicatorBg : colors.bgSurfaceSubtle,
             borderRadius: BorderRadius.circular(AppRadii.iconBox),
-            border: Border.all(
-              color: colors.borderSubtle,
-              width: AppSizes.borderWidth,
-            ),
           ),
           child: Icon(
             icon,
-            size: 18,
-            color: colors.textPrimary,
+            size: 19,
+            color: highlightTitle ? colors.navIndicatorFg : colors.textPrimary,
           ),
         ),
         const SizedBox(width: AppSpacing.sm),

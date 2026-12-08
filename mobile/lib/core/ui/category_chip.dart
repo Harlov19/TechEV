@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:techev/core/theme/app_theme.dart';
 import 'package:techev/core/theme/tokens.dart';
 
-/// Pill-shaped filter chip used for categories, cities, and format filters.
+/// WhatsApp-style pill filter chip used for categories, cities, and formats.
 class CategoryChip extends StatelessWidget {
   const CategoryChip({
     super.key,
@@ -20,20 +20,13 @@ class CategoryChip extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = context.colors;
-    final bg = selected ? colors.ctaPrimaryBg : colors.bgSurface;
-    final fg = selected ? colors.ctaPrimaryFg : colors.textSecondary;
-    final border = selected ? colors.ctaPrimaryBg : colors.borderSubtle;
+    final bg = selected ? colors.navIndicatorBg : colors.bgSurfaceSubtle;
+    final fg = selected ? colors.navIndicatorFg : colors.textSecondary;
 
     return Material(
       color: bg,
       elevation: 0,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(AppRadii.pill),
-        side: BorderSide(
-          color: border,
-          width: AppSizes.borderWidth,
-        ),
-      ),
+      shape: const StadiumBorder(),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
@@ -52,7 +45,7 @@ class CategoryChip extends StatelessWidget {
                   label,
                   style: context.text.meta.copyWith(
                     color: fg,
-                    fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+                    fontWeight: selected ? FontWeight.w700 : FontWeight.w500,
                   ),
                 ),
               ],
