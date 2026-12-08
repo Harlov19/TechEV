@@ -52,29 +52,51 @@ class _DiscoverPageState extends State<DiscoverPage> {
         return Scaffold(
           appBar: AppBar(
             titleSpacing: AppSpacing.md,
-            title: GestureDetector(
-              onTap: controller.cycleCity,
-              child: Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Icon(
-                    Icons.location_on_outlined,
-                    size: 18,
+            title: Row(
+              children: [
+                Text(
+                  'TechEv',
+                  style: context.text.screenTitle.copyWith(
                     color: colors.brandPrimary,
                   ),
-                  const SizedBox(width: AppSpacing.xxs),
-                  Text(
-                    controller.selectedCity,
-                    style: context.text.sectionTitle,
+                ),
+                const SizedBox(width: AppSpacing.sm),
+                GestureDetector(
+                  onTap: controller.cycleCity,
+                  child: Container(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpacing.xs,
+                      vertical: AppSpacing.xxs,
+                    ),
+                    decoration: BoxDecoration(
+                      color: colors.bgSurfaceSubtle,
+                      borderRadius: BorderRadius.circular(AppRadii.pill),
+                    ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(
+                          Icons.location_on_outlined,
+                          size: 14,
+                          color: colors.brandPrimary,
+                        ),
+                        const SizedBox(width: AppSpacing.xxs),
+                        Text(
+                          controller.selectedCity,
+                          style: context.text.badge.copyWith(
+                            color: colors.textPrimary,
+                          ),
+                        ),
+                        Icon(
+                          Icons.keyboard_arrow_down_rounded,
+                          size: 16,
+                          color: colors.textSecondary,
+                        ),
+                      ],
+                    ),
                   ),
-                  const SizedBox(width: AppSpacing.xxs),
-                  Icon(
-                    Icons.keyboard_arrow_down_rounded,
-                    size: 18,
-                    color: colors.textSecondary,
-                  ),
-                ],
-              ),
+                ),
+              ],
             ),
             actions: [
               IconButton(

@@ -33,6 +33,17 @@ class _UiGalleryScreenState extends State<UiGalleryScreen> {
   Widget build(BuildContext context) {
     final colors = context.colors;
 
+    final swatches = <(String, Color)>[
+      ('bgCanvas', colors.bgCanvas),
+      ('bgSurface', colors.bgSurface),
+      ('bgSurfaceSubtle', colors.bgSurfaceSubtle),
+      ('brandPrimary', colors.brandPrimary),
+      ('navIndicatorBg', colors.navIndicatorBg),
+      ('navIndicatorFg', colors.navIndicatorFg),
+      ('textPrimary', colors.textPrimary),
+      ('textSecondary', colors.textSecondary),
+    ];
+
     return Scaffold(
       appBar: AppBar(
         title: const Text('Design System Gallery'),
@@ -52,6 +63,21 @@ class _UiGalleryScreenState extends State<UiGalleryScreen> {
       body: ListView(
         padding: const EdgeInsets.all(AppSpacing.md),
         children: [
+          Text('WhatsApp Semantic Colors', style: context.text.sectionTitle),
+          const SizedBox(height: AppSpacing.xs),
+          AppCard(
+            child: Wrap(
+              spacing: AppSpacing.sm,
+              runSpacing: AppSpacing.sm,
+              children: swatches
+                  .map((entry) => _ColorSwatchItem(
+                        label: entry.$1,
+                        color: entry.$2,
+                      ))
+                  .toList(),
+            ),
+          ),
+          const SizedBox(height: AppSpacing.lg),
           Text('Typography Scale', style: context.text.sectionTitle),
           const SizedBox(height: AppSpacing.xs),
           AppCard(
@@ -60,14 +86,14 @@ class _UiGalleryScreenState extends State<UiGalleryScreen> {
               children: [
                 Text('Display Title (24)', style: context.text.displayTitle),
                 const SizedBox(height: AppSpacing.xxs),
-                Text('Screen Title (20)', style: context.text.screenTitle),
+                Text('Screen Title (22)', style: context.text.screenTitle),
                 const SizedBox(height: AppSpacing.xxs),
                 Text('Section Title (16)', style: context.text.sectionTitle),
                 const SizedBox(height: AppSpacing.xxs),
                 Text('Card Title (15)', style: context.text.cardTitle),
                 const SizedBox(height: AppSpacing.xxs),
                 Text(
-                  'Body Copy (14) — High-clarity neutral copy with generous line height.',
+                  'Body Copy (14) — Clean neutral copy with generous line height.',
                   style: context.text.body,
                 ),
                 const SizedBox(height: AppSpacing.xxs),
@@ -114,8 +140,7 @@ class _UiGalleryScreenState extends State<UiGalleryScreen> {
             }).toList(),
           ),
           const SizedBox(height: AppSpacing.lg),
-          Text('Luma Metadata & Organizer Rows',
-              style: context.text.sectionTitle),
+          Text('Metadata & Organizer Rows', style: context.text.sectionTitle),
           const SizedBox(height: AppSpacing.xs),
           AppCard(
             child: Column(
@@ -184,6 +209,41 @@ class _UiGalleryScreenState extends State<UiGalleryScreen> {
           const SizedBox(height: AppSpacing.xl),
         ],
       ),
+    );
+  }
+}
+
+class _ColorSwatchItem extends StatelessWidget {
+  const _ColorSwatchItem({
+    required this.label,
+    required this.color,
+  });
+
+  final String label;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = context.colors;
+
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Container(
+          width: AppSpacing.lg,
+          height: AppSpacing.lg,
+          decoration: BoxDecoration(
+            color: color,
+            borderRadius: BorderRadius.circular(AppRadii.sm),
+            border: Border.all(
+              color: colors.borderStrong,
+              width: AppSizes.borderWidth,
+            ),
+          ),
+        ),
+        const SizedBox(width: AppSpacing.xs),
+        Text(label, style: context.text.badge),
+      ],
     );
   }
 }
