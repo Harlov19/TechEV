@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:techev/core/theme/tokens.dart';
 
-/// Semantic colors for the TechEv Luma-inspired theme.
+/// Semantic colors for the TechEv Modern WhatsApp-inspired theme.
 /// Access via `context.colors`.
 @immutable
 class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
@@ -17,6 +17,8 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
     required this.brandPrimary,
     required this.ctaPrimaryBg,
     required this.ctaPrimaryFg,
+    required this.navIndicatorBg,
+    required this.navIndicatorFg,
     required this.badgeFreeBg,
     required this.badgeFreeFg,
     required this.badgeOnlineBg,
@@ -38,6 +40,8 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
   final Color brandPrimary;
   final Color ctaPrimaryBg;
   final Color ctaPrimaryFg;
+  final Color navIndicatorBg;
+  final Color navIndicatorFg;
   final Color badgeFreeBg;
   final Color badgeFreeFg;
   final Color badgeOnlineBg;
@@ -57,8 +61,10 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
     textSecondary: AppPalette.lightTextSecondary,
     textMuted: AppPalette.lightTextMuted,
     brandPrimary: AppPalette.brandLight,
-    ctaPrimaryBg: AppPalette.lightTextPrimary,
+    ctaPrimaryBg: AppPalette.brandLight,
     ctaPrimaryFg: AppPalette.lightSurface,
+    navIndicatorBg: AppPalette.navIndicatorBgLight,
+    navIndicatorFg: AppPalette.navIndicatorFgLight,
     badgeFreeBg: AppPalette.freeBgLight,
     badgeFreeFg: AppPalette.freeFgLight,
     badgeOnlineBg: AppPalette.onlineBgLight,
@@ -79,8 +85,10 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
     textSecondary: AppPalette.darkTextSecondary,
     textMuted: AppPalette.darkTextMuted,
     brandPrimary: AppPalette.brandDark,
-    ctaPrimaryBg: AppPalette.darkTextPrimary,
+    ctaPrimaryBg: AppPalette.brandDark,
     ctaPrimaryFg: AppPalette.darkCanvas,
+    navIndicatorBg: AppPalette.navIndicatorBgDark,
+    navIndicatorFg: AppPalette.navIndicatorFgDark,
     badgeFreeBg: AppPalette.freeBgDark,
     badgeFreeFg: AppPalette.freeFgDark,
     badgeOnlineBg: AppPalette.onlineBgDark,
@@ -104,6 +112,8 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
     Color? brandPrimary,
     Color? ctaPrimaryBg,
     Color? ctaPrimaryFg,
+    Color? navIndicatorBg,
+    Color? navIndicatorFg,
     Color? badgeFreeBg,
     Color? badgeFreeFg,
     Color? badgeOnlineBg,
@@ -125,6 +135,8 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
       brandPrimary: brandPrimary ?? this.brandPrimary,
       ctaPrimaryBg: ctaPrimaryBg ?? this.ctaPrimaryBg,
       ctaPrimaryFg: ctaPrimaryFg ?? this.ctaPrimaryFg,
+      navIndicatorBg: navIndicatorBg ?? this.navIndicatorBg,
+      navIndicatorFg: navIndicatorFg ?? this.navIndicatorFg,
       badgeFreeBg: badgeFreeBg ?? this.badgeFreeBg,
       badgeFreeFg: badgeFreeFg ?? this.badgeFreeFg,
       badgeOnlineBg: badgeOnlineBg ?? this.badgeOnlineBg,
@@ -151,6 +163,8 @@ class AppSemanticColors extends ThemeExtension<AppSemanticColors> {
       brandPrimary: Color.lerp(brandPrimary, other.brandPrimary, t)!,
       ctaPrimaryBg: Color.lerp(ctaPrimaryBg, other.ctaPrimaryBg, t)!,
       ctaPrimaryFg: Color.lerp(ctaPrimaryFg, other.ctaPrimaryFg, t)!,
+      navIndicatorBg: Color.lerp(navIndicatorBg, other.navIndicatorBg, t)!,
+      navIndicatorFg: Color.lerp(navIndicatorFg, other.navIndicatorFg, t)!,
       badgeFreeBg: Color.lerp(badgeFreeBg, other.badgeFreeBg, t)!,
       badgeFreeFg: Color.lerp(badgeFreeFg, other.badgeFreeFg, t)!,
       badgeOnlineBg: Color.lerp(badgeOnlineBg, other.badgeOnlineBg, t)!,

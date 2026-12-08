@@ -23,8 +23,6 @@ class AppTextStyles extends ThemeExtension<AppTextStyles> {
   final TextStyle meta;
   final TextStyle badge;
 
-  /// Builds typography bound to the given semantic palette.
-  /// Add `fontFamily: 'Plus Jakarta Sans'` once font assets or `google_fonts` are bundled.
   factory AppTextStyles.fromColors(AppSemanticColors colors) {
     const tabular = <FontFeature>[FontFeature.tabularFigures()];
     return AppTextStyles(
@@ -36,7 +34,7 @@ class AppTextStyles extends ThemeExtension<AppTextStyles> {
         color: colors.textPrimary,
       ),
       screenTitle: TextStyle(
-        fontSize: 20,
+        fontSize: 22,
         fontWeight: FontWeight.w700,
         height: 1.25,
         letterSpacing: -0.3,
